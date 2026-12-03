@@ -760,7 +760,7 @@ async function solveAltchaIfPresent(page, stageName = "Renew阶段", maxAttempts
             // --- Renew 逻辑 ---
             let renewSuccess = false;
             // 2. 一个扁平化的主循环：尝试 Renew 整个流程 (最多 20 次)
-            for (let attempt = 1; attempt <= 20; attempt++) {
+            for (let attempt = 1; attempt <= 2; attempt++) {
                 let hasCaptchaError = false;
 
                 // 1. 如果是重试 (attempt > 1)，说明之前失败了或者刚刷新完页面
